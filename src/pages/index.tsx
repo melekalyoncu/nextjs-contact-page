@@ -9,7 +9,7 @@ const index = () => {
   return (
     <div className="container mx-auto p-4 bg-[#FFF5FF] ">
       <Header />
-      <p className="mt-8 mb-8 font-bold text-2xl text-center text-blue-600">
+      <p className="mt-8 mb-8 font-bold text-2xl text-center text-[#4F6FAE]">
         Welcome to our website! We are excited to have you here. Explore our content and feel free to reach out if you have any questions.
       </p>
       <Image src="/images/5.png" alt="" width={1200} height={1200} aria-hidden />

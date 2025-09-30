@@ -3,8 +3,8 @@ import Image from "next/image";
 
 const Contact = () => {
   return (
-    <div className="flex flex-col justify-center items-center min-h-screen gap-8 bg-amber-100 p-6">
-      <h1 className="text-blue-500 font-medium text-2xl md:text-3xl">
+    <div className="flex flex-col justify-center items-center min-h-screen gap-8 bg-[FFF5ED] p-6">
+      <h1 className="text-[#4F6FAE] font-medium text-2xl md:text-3xl">
         Let’s Talk With Us
       </h1>
 
@@ -23,24 +23,25 @@ const Contact = () => {
 
         {/* Form */}
         <div className="flex-1 w-full">
-          <form className="flex flex-col gap-4 bg-amber-50 p-6 rounded-lg shadow-md">
+          <form className="flex flex-col gap-4 bg-[#FFF5FF] p-6 rounded-lg shadow-md">
             <input
               type="text"
               placeholder="Your Name"
-              className="p-2 border border-gray-300 rounded"
+              className="p-2 border text-gray-400 border-gray-300 rounded"
             />
             <input
               type="email"
               placeholder="Your Email"
-              className="p-2 border border-gray-300 rounded"
+              className="p-2 border text-gray-400 border-gray-300 rounded"
             />
             <textarea
               placeholder="Your Message"
-              className="p-2 border border-gray-300 rounded min-h-[120px]"
+              className="p-2 border text-gray-400 border-gray-300 rounded min-h-[120px]"
             ></textarea>
             <button
               type="submit"
-              className="bg-amber-500 text-white p-2 rounded hover:bg-amber-600 transition"
+              className="bg-[#E8A6B8] hover:bg-[#DB8FA5] active:bg-[#CF7E96] text-white
+               rounded-2xl px-4 py-2"
             >
               Send Message
             </button>
